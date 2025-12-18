@@ -1,3 +1,6 @@
+Sarim Ali Khan
+(Full Stack Developer)
+
 Task Management System (TMS)
 
 A simple and efficient Task Management System built with CodeIgniter 3, Bootstrap 5, and jQuery.
