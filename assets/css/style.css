@@ -1,0 +1,130 @@
+/* ===============================
+   Task Management System - CSS
+   Author: Sarim Ali Khan (Full Stack Developer)
+   =============================== */
+
+body {
+	background-color: #f8f9fa;
+}
+.navbar {
+	box-shadow: 0 2px 4px rgba(0,0,0,.1);
+	margin-bottom: 20px;
+}
+.task-priority-high {
+	background-color: #f8d7da;
+	border-left: 4px solid #dc3545;
+}
+
+.task-priority-medium {
+	background-color: #fff3cd;
+	border-left: 4px solid #ffc107;
+}
+
+.task-priority-low {
+	background-color: #d1e7dd;
+	border-left: 4px solid #198754;
+}
+
+.task-status-pending {
+	color: #6c757d;
+}
+
+.task-status-in_progress {
+	color: #ffc107;
+}
+
+.task-status-completed {
+	color: #198754;
+}
+
+.table-hover tbody tr {
+	transition: background-color 0.2s;
+}
+
+.table-hover tbody tr:hover {
+	background-color: rgba(0, 123, 255, 0.05) !important;
+}
+
+.badge {
+	font-size: 0.85em;
+	padding: 5px 10px;
+}
+.table-hover tbody tr:hover {
+	background-color: rgba(0, 0, 0, 0.02);
+}
+.btn-group-sm > .btn {
+	padding: 0.25rem 0.5rem;
+	font-size: 0.875rem;
+}
+
+.input-group-text {
+	background-color: #fff;
+	border-right: 0;
+}
+
+.form-control:focus + .input-group-text {
+	border-color: #86b7fe;
+	box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+.btn-group .btn.active {
+	background-color: #0d6efd;
+	color: white;
+	border-color: #0d6efd;
+}
+
+.filters-badge {
+	position: absolute;
+	top: -8px;
+	right: -8px;
+}
+
+.highlight {
+	background-color: #fff3cd;
+	padding: 2px 4px;
+	border-radius: 3px;
+}
+
+.search-empty-state {
+	padding: 3rem 0;
+	text-align: center;
+}
+
+@media (max-width: 768px) {
+	.card-header .row {
+		flex-direction: column;
+	}
+	.card-header .col-md-6,
+	.card-header .col-md-4,
+	.card-header .col-md-2 {
+		width: 100%;
+		margin-bottom: 10px;
+	}
+	.btn-group {
+		flex-wrap: wrap;
+	}
+	.btn-group .btn {
+		margin-bottom: 5px;
+	}
+}
+
+.badge {
+	font-size: 0.85em;
+	padding: 5px 10px;
+}
+.table-hover tbody tr:hover {
+	background-color: rgba(0, 0, 0, 0.02);
+	cursor: pointer;
+}
+.btn-group-sm > .btn {
+	padding: 0.25rem 0.5rem;
+	font-size: 0.875rem;
+}
+
+.modal.fade .modal-dialog {
+	transform: translate(0, -50px);
+	transition: transform 0.3s ease-out;
+}
+.modal.show .modal-dialog {
+	transform: translate(0, 0);
+}
